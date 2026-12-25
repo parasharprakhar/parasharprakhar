@@ -15,7 +15,7 @@ Senior Operations & Digital Transformation Leader — Bengaluru, India
 ---
 
 ## Snapshot
-- 13+ years in global operations, automation & analytics
+- 14 years in global operations, automation & analytics
 - Automation & Analytics Programme Lead | RPA Strategist | People Manager (17+)
 - GCC/GBS — Order Management & Customer Service (O2C) specialist
 
